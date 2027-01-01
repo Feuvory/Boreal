@@ -24,6 +24,10 @@ Get the latest build from [Releases](https://github.com/Feuvory/Boreal/releases)
 
 In development. Microsoft sign-in will work once Mojang approves the launcher. Requires Windows 10/11 x64 or Linux x64.
 
+## Создатели
+- mlechny (Designer, creator)
+- claude (Coder)
+  
 ## License
 
 Copyright (c) 2026-2027 Mlechny. All rights reserved, see [LICENSE](LICENSE). Third-party components are listed in [THIRD-PARTY](THIRD-PARTY/README.md).
