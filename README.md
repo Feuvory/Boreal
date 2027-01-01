@@ -1,2 +1,29 @@
+<img src="docs/img/boreal.png" width="96" alt="Boreal">
+
 # Boreal
-A minecraft launcher
+
+A free, non-commercial Minecraft: Java Edition launcher for low-end PCs, written in Rust. [Русская версия](README.ru.md)
+
+![Boreal](docs/img/screens.png)
+
+- Microsoft sign-in in the system browser (OAuth 2.0 with PKCE). The launcher never sees the password
+- Checks that the player owns Minecraft: Java Edition
+- Downloads game files from official Mojang servers by default and verifies their hashes
+- Separate instances with Fabric, Forge and NeoForge, a catalog with Modrinth and CurseForge
+- Ely.by and other third-party sign-in servers for players who use them
+- Tokens are stored in Windows Credential Manager or Secret Service, never in plain files
+- No telemetry, no ads
+
+The game cannot be played without a signed-in account. If the sign-in servers are unreachable, a previously verified account keeps working for up to 7 days.
+
+## Status
+
+In development. Microsoft sign-in will work once Mojang approves the launcher. Requires Windows 10/11 x64 or Linux x64.
+
+## License
+
+Copyright (c) 2026-2027 Mlechny. All rights reserved, see [LICENSE](LICENSE). Third-party components are listed in [THIRD-PARTY](THIRD-PARTY/README.md).
+
+[![Made with Slint](docs/img/made-with-slint.png)](https://slint.dev)
+
+Not affiliated with or endorsed by Mojang or Microsoft.
