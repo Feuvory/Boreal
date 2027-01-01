@@ -16,6 +16,10 @@ A free, non-commercial Minecraft: Java Edition launcher for low-end PCs, written
 
 The game cannot be played without a signed-in account. If the sign-in servers are unreachable, a previously verified account keeps working for up to 7 days.
 
+## Download
+
+Get the latest build from [Releases](https://github.com/Feuvory/Boreal/releases). Unpack it and run `boreal.exe` (Windows) or `boreal` (Linux).
+
 ## Status
 
 In development. Microsoft sign-in will work once Mojang approves the launcher. Requires Windows 10/11 x64 or Linux x64.
