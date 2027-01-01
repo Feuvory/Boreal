@@ -9,7 +9,10 @@ A free, non-commercial Minecraft: Java Edition launcher for low-end PCs, written
 - Microsoft sign-in in the system browser (OAuth 2.0 with PKCE). The launcher never sees the password
 - Checks that the player owns Minecraft: Java Edition
 - Downloads game files from official Mojang servers by default and verifies their hashes
-- Separate instances with Fabric, Forge and NeoForge, a catalog with Modrinth and CurseForge
+- Separate instances with Fabric, Quilt, Forge, NeoForge or the plain game, a catalog with Modrinth and CurseForge
+- Worlds, servers, resource packs, data packs and pictures managed from the launcher
+- Imports and exports Modrinth, CurseForge, Prism and MultiMC packs
+- Discord status with the server or world and the game version
 - Ely.by and other third-party sign-in servers for players who use them
 - Tokens are stored in Windows Credential Manager or Secret Service, never in plain files
 - No telemetry, no ads
