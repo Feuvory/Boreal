@@ -12,6 +12,8 @@ A free, non-commercial Minecraft: Java Edition launcher for low-end PCs, written
 - Separate instances with Fabric, Quilt, Forge, NeoForge or the plain game, a catalog with Modrinth and CurseForge
 - Worlds, servers, resource packs, data packs and pictures managed from the launcher
 - Imports and exports Modrinth, CurseForge, Prism and MultiMC packs
+- Server browser: our picks plus two open monitoring APIs, with banners, sorting and filters
+- Backgrounds, corner characters, Prism cat packs and your own pictures
 - Discord status with the server or world and the game version
 - Ely.by and other third-party sign-in servers for players who use them
 - Tokens are stored in Windows Credential Manager or Secret Service, never in plain files
